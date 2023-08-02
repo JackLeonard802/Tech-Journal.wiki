@@ -19,6 +19,27 @@ $ sudo vim /etc/hosts
 <IP> <HOSTNAME>
 ```
 
+# Install and enable SSH
+
+## Install openssh-server
+
+```
+sudo apt update
+sudo apt install openssh-server
+```
+
+## Verify status
+
+```
+sudo systemctl status ssh
+```
+
+## Open firewall if needed
+
+```
+sudo ufw allow ssh
+```
+
 # Install and Configure MySQL/MariaDB
 
 ## Update packages and install DB
